@@ -16,19 +16,23 @@ public class GameManager : MonoBehaviour
     void Start()
     {
         DontDestroyOnLoad(gameObject);
-        heartCount = 3;
     }
 
     // Update is called once per frame
     void Update()
     {
-        try {
+        GameObject scoreObject = GameObject.Find("ScoreText");
+        if (scoreObject != null)
+        {
             scoreText = GameObject.Find("ScoreText").GetComponent<TextMeshProUGUI>();
             scoreText.text = score.ToString();
-        } catch (NullReferenceException)
+        }
+        
+        GameObject coinObject = GameObject.Find("CoinCount");
+        if (coinObject)
         {
             coinCount = GameObject.Find("CoinCount").GetComponent<TextMeshProUGUI>();
-            coinCount.text =  maxCoins.ToString();
+            coinCount.text = maxCoins.ToString();
         }
         
     }

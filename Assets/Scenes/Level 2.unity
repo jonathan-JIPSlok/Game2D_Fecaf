@@ -230,7 +230,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7285739670943412708, guid: 40d255ed42945824dbb0249c0f5d9902, type: 3}
       propertyPath: m_Name
-      value: bg_forest_0
+      value: BackGround
       objectReference: {fileID: 0}
     - target: {fileID: 7285739670943412708, guid: 40d255ed42945824dbb0249c0f5d9902, type: 3}
       propertyPath: m_TagString

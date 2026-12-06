@@ -18,6 +18,8 @@ public class InitButton : MonoBehaviour
 
     public void Iniciar()
     {
+        GameManager.heartCount = 3;
+        GameManager.score = 0;
         SceneManager.LoadScene("Level 1");
     }
 

@@ -7,7 +7,6 @@ public class DeathArea : MonoBehaviour
 
     private AudioSource deathSound;
     private bool killed;
-    private int heartDestroy;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -20,13 +19,17 @@ public class DeathArea : MonoBehaviour
     {
         if (!deathSound.isPlaying && killed)
         {
-            SceneManager.LoadScene(SceneManager.GetActiveScene().name);
-            GameManager.score = 0;
-            heartDestroy = GameManager.heartCount;
-            Destroy(GameObject.Find("HeartImage_" + heartDestroy));
+            Destroy(GameObject.Find("HeartImage_" + GameManager.heartCount));
             GameManager.heartCount -- ;
+            GameObject.Find("Player").transform.position = new Vector2(-8.49f, -3.54f);
             killed = false;
+            Debug.Log(GameManager.heartCount);
+            if (GameManager.heartCount == 0)
+            {
+                SceneManager.LoadScene("GameOver");
+            }
         }
+        
     }
 
     private void OnTriggerEnter2D(Collider2D collision) {
