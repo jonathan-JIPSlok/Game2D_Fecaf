@@ -9,6 +9,9 @@ EditorBuildSettings:
     path: Assets/Scenes/Menu.unity
     guid: 84ecfe64cd393d945b8ae8aa3b77703f
   - enabled: 1
+    path: Assets/Scenes/GameOver.unity
+    guid: 1e9fd7c9a532fa34dbfa3812270816e8
+  - enabled: 1
     path: Assets/Scenes/Level 1.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
   - enabled: 1
