@@ -30,11 +30,6 @@ public class DeathArea : MonoBehaviour
         if (collision.gameObject.tag == "Player") {
             killed = true;
             deathSound.Play();
-            if (GameManager.maxCoins < GameManager.score)
-            {
-                GameManager.maxCoins = GameManager.score;
-                PlayerPrefs.SetInt(GameManager.MAX_COINS_KEY, GameManager.score);
-            }
         }
     }
 }

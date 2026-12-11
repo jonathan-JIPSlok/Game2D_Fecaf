@@ -4,7 +4,7 @@ using UnityEngine.SceneManagement;
 
 public class GameManager : MonoBehaviour
 {
-    public const string MAX_COINS_KEY= "MaxCoins";
+    private const string MAX_COINS_KEY= "MaxCoins";
 
     public static int score;
     public static int maxCoins;
@@ -40,6 +40,12 @@ public class GameManager : MonoBehaviour
         {
             SceneManager.LoadScene("GameOver");
             heartCount = 3;
+        }
+
+        if (score > maxCoins)
+        {
+            PlayerPrefs.SetInt(MAX_COINS_KEY, score);
+            maxCoins = score;
         }
         
     }
