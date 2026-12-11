@@ -2,6 +2,7 @@ using UnityEngine;
 
 public class CameraManipuling : MonoBehaviour
 {
+    public float MinPositionX = 0f;
 
     private GameObject player;
 
@@ -16,14 +17,14 @@ public class CameraManipuling : MonoBehaviour
     {
         if (player.transform.position.x > transform.position.x ||
             player.transform.position.x < transform.position.x &&
-            transform.position.x > 0)
+            transform.position.x > MinPositionX)
 
         {
             transform.position = new Vector3(player.transform.position.x, 0, -10);
         }
-        if (transform.position.x < 0)
+        if (transform.position.x < MinPositionX)
         {
-            transform.position = new Vector3(-0.04f, 0, -10);
+            transform.position = new Vector3(MinPositionX, 0, -10);
         }
     }
 }

@@ -1,13 +1,13 @@
-using System;
 using TMPro;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class GameManager : MonoBehaviour
 {
 
     public static int score;
     public static int maxCoins;
-    public static int heartCount;
+    public static int heartCount = 3;
 
     private TextMeshProUGUI scoreText;
     private TextMeshProUGUI coinCount;
@@ -33,6 +33,11 @@ public class GameManager : MonoBehaviour
         {
             coinCount = GameObject.Find("CoinCount").GetComponent<TextMeshProUGUI>();
             coinCount.text = maxCoins.ToString();
+        }
+        if (heartCount <= 0)
+        {
+            SceneManager.LoadScene("GameOver");
+            heartCount = 3;
         }
         
     }

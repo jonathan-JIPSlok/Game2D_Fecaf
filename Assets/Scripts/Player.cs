@@ -5,11 +5,14 @@ public class Player : MonoBehaviour
 {
 
     public float speed;
+
     public float jump;
 
     private float move;
     private bool isOnFloor;
     private bool isMoving;
+    private bool buttonJump = false;
+    private bool buttonRun = false;
 
     private AudioSource runSound;
     private AudioSource jumpSound;
@@ -17,21 +20,38 @@ public class Player : MonoBehaviour
     public Rigidbody2D rb;
     public Animator anim;
     public SpriteRenderer sprite;
+    public 
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         runSound = GameObject.Find("RunSound").GetComponent<AudioSource>();
         jumpSound = GameObject.Find("JumpSound").GetComponent<AudioSource>();
     }
 
-    // Update is called once per frame
     void Update()
     {
         move = Input.GetAxis("Horizontal"); // Pega as coordenadas do player
 
-        rb.linearVelocity = new UnityEngine.Vector2(move * speed, rb.linearVelocityY); // faz o player se mover
-        if (Input.GetButtonDown("Jump") && isOnFloor) // Faz o player pular
+        buttonRun = Input.GetKey(KeyCode.LeftShift);
+
+        // Andar e Correr
+        if (buttonRun && isOnFloor)
+        {
+            rb.linearVelocity = new UnityEngine.Vector2(move * speed * 1.3f, rb.linearVelocityY); // faz o player se correr
+        } else
+        {
+            rb.linearVelocity = new UnityEngine.Vector2(move * speed, rb.linearVelocityY); // faz o player se mover
+        }
+
+        buttonJump = Input.GetButtonDown("Jump");
+
+        // Pular
+        if (buttonJump && isOnFloor && buttonRun)
+        {
+            rb.AddForce(new UnityEngine.Vector2(rb.linearVelocityX, jump * 1.1f));
+            isOnFloor = false;
+            jumpSound.Play();
+        } else if (buttonJump && isOnFloor) // Faz o player pular
         {
             rb.AddForce(new UnityEngine.Vector2(rb.linearVelocityX, jump));
             isOnFloor = false;

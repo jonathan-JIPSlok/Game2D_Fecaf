@@ -1,6 +1,5 @@
-using System;
 using UnityEngine;
-using UnityEngine.SceneManagement;
+
 
 public class DeathArea : MonoBehaviour
 {
@@ -23,11 +22,6 @@ public class DeathArea : MonoBehaviour
             GameManager.heartCount -- ;
             GameObject.Find("Player").transform.position = new Vector2(-8.49f, -3.54f);
             killed = false;
-            
-            if (GameManager.heartCount == 0)
-            {
-                SceneManager.LoadScene("GameOver");
-            }
         }
         
     }

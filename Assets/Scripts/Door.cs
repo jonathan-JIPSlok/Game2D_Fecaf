@@ -29,6 +29,7 @@ public class Door : MonoBehaviour
 
     private void NextLevel()
     {
+        GameManager.heartCount = 3;
         SceneManager.LoadScene(nextLevel);
     }
 }
