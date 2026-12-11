@@ -20,7 +20,6 @@ public class Player : MonoBehaviour
     public Rigidbody2D rb;
     public Animator anim;
     public SpriteRenderer sprite;
-    public 
 
     void Start()
     {

@@ -4,6 +4,7 @@ using UnityEngine.SceneManagement;
 
 public class GameManager : MonoBehaviour
 {
+    public const string MAX_COINS_KEY= "MaxCoins";
 
     public static int score;
     public static int maxCoins;
@@ -16,6 +17,7 @@ public class GameManager : MonoBehaviour
     void Start()
     {
         DontDestroyOnLoad(gameObject);
+        maxCoins = PlayerPrefs.GetInt(MAX_COINS_KEY, 0);
     }
 
     // Update is called once per frame
