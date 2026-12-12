@@ -6,7 +6,7 @@ O jogador percorre três fases de ambiente florestal, coleta moedas, evita armad
 
 ## Recursos
 
-- Três fases: Menu, Level 1, Level 2 e Level 3
+- Menu inicial, três fases jogáveis (Level 1, Level 2 e Level 3) e tela de Game Over.
 - Movimento horizontal, corrida e pulo
 - Animações de personagem em repouso, caminhada e pulo
 - Plataforma móvel horizontal
@@ -178,3 +178,31 @@ O pacote está licenciado como CC0, portanto a atribuição não é obrigatória
 - **Autor:** [cdgramos](https://opengameart.org/users/cdgramos)
 - **Licença:** [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/)
 - **Arquivo utilizado:** `Assets/Sprites/items/heart.png`
+
+## Créditos de áudio
+
+Os sons foram obtidos pelo Unity Asset Store. A redistribuição e o uso comercial seguem o [Unity Asset Store Standard EULA](https://unity.com/legal/as-terms).
+
+### Música
+
+- **Pacote:** [8Bit Music - 062022](https://assetstore.unity.com/packages/audio/music/8-bit-music-062022-225623)
+- **Criador:** [GWriterStudio](https://assetstore.unity.com/publishers/27610)
+- **Licença:** Unity Asset Store Standard EULA
+- **Arquivo utilizado:** `Assets/Sounds/8Bit Music - 062022/4. Track 4.wav`
+
+### Passos
+
+- **Pacote:** [Footsteps - Essentials](https://assetstore.unity.com/packages/audio/sound-fx/foley/footsteps-essentials-189879)
+- **Criador:** [Nox_Sound](https://assetstore.unity.com/publishers/52638)
+- **Licença:** Unity Asset Store Standard EULA
+- **Arquivo utilizado:** `Assets/Sounds/Footsteps - Essentials/Footsteps_Mud/Footsteps_Mud_Run/Footsteps_Mud_Run_03.wav`
+
+### Efeitos sonoros
+
+- **Pacote:** [Cozy Feedback SFX - Free](https://assetstore.unity.com/packages/audio/sound-fx/cozy-feedback-sfx-free-412370)
+- **Criador:** [AmazingSFX](https://assetstore.unity.com/publishers/160504)
+- **Licença:** Unity Asset Store Standard EULA
+- **Arquivos utilizados:**
+  - `Assets/Sounds/AmazingSFX/Cozy Feedback SFX Free/Audio/Items/Item_Pickup_03.wav` - efeito de pulo
+  - `Assets/Sounds/AmazingSFX/Cozy Feedback SFX Free/Audio/Rewards/Reward_LevelUp_03.wav` - efeito de coleta
+  - `Assets/Sounds/AmazingSFX/Cozy Feedback SFX Free/Audio/UI/UI_Error_03.wav` - efeito de morte
