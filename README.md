@@ -139,3 +139,42 @@ Assets/
 ## Observações
 
 Este repositório utiliza assets visuais e sonoros adicionais armazenados em `Assets/Sprites` e `Assets/Sounds`. Os materiais gráficos e sonoros devem ser verificados quanto aos termos de uso antes de distribuição comercial.
+
+## Créditos
+
+### Arte dos personagens
+
+- **Pacote:** [Classic Hero and Baddies Pack](https://opengameart.org/content/classic-hero-and-baddies-pack)
+- **Autor:** [GrafxKid](https://opengameart.org/users/grafxkid)
+- **Licença:** [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/)
+- **Arquivos utilizados:** `Assets/Sprites/Players/Sprites_1.png`
+
+O pacote está licenciado como CC0, portanto a atribuição não é obrigatória. Mesmo assim, os créditos são exibidos aqui em reconhecimento ao trabalho do autor.
+
+### Itens e elementos
+
+- **Pacote:** [Items and elements](https://opengameart.org/content/items-and-elements)
+- **Autor:** [GrafxKid](https://opengameart.org/users/grafxkid)
+- **Licença:** [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/)
+- **Arquivos utilizados:** `Assets/Sprites/items/Items1.png`
+
+### Cenário de floresta
+
+- **Pacote:** [2D Platformer Forest Pack](https://opengameart.org/content/2d-platformer-forest-pack)
+- **Autor:** [Tio Aimar](https://opengameart.org/users/tio-aimar)
+- **Licença:** [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/)
+- **Arquivos utilizados:** `Assets/Sprites/Background/` e `Assets/Sprites/Ground/`
+
+### Portas
+
+- **Pacote:** [RPGmaker-style doors](https://opengameart.org/content/rpgmaker-style-doors)
+- **Autor:** [Tom L](https://opengameart.org/users/tom-l)
+- **Licença:** [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/)
+- **Arquivo utilizado:** `Assets/Sprites/items/door.png`
+
+### Coração
+
+- **Pacote:** [Heart](https://opengameart.org/content/heart-1)
+- **Autor:** [cdgramos](https://opengameart.org/users/cdgramos)
+- **Licença:** [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/)
+- **Arquivo utilizado:** `Assets/Sprites/items/heart.png`
