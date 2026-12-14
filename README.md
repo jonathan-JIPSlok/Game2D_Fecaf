@@ -1,4 +1,4 @@
-# 2D Fecaf
+# José Aventureiro
 
 Jogo de plataforma 2D desenvolvido na Unity como projeto de aprendizado e demonstração de mecânicas básicas de jogos.
 
